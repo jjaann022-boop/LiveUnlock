@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Live Unlock</string>
+    <string name="need_photos">Choose both pictures first</string>
+    <string name="choose_both">In the next screen choose “Home and lock screens” if it is offered</string>
+    <string name="no_chooser">This phone has no live wallpaper screen</string>
+    <string name="photo_failed">Couldn\'t read that picture</string>
+</resources>
